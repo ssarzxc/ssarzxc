@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there 👋 I'm Ara
 
-<!--
-**ssarzxc/ssarzxc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BSIT Student | Junior UI/UX Designer & Frontend Developer  
 
-Here are some ideas to get you started:
+I’m passionate about **creating web applications**, experimenting with **new technologies**, and turning concepts into functional projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- **Languages:** PHP, C++, JavaScript, TypeScript, Java  
+- **Web & Frameworks:** HTML5, CSS3, Tailwind CSS, Laravel, AlpineJS, Next.js  
+- **Mobile:** Flutter  
+- **Database:** MySQL  
+- **Tools:** Figma, Git, GitHub, VS Code
+
+## Projects
+- [Rental Management System](https://github.com/aydilwakem/RentalManagementSystem) – Web app for **guest room booking** and **admin management** of reservations, payments, and facilities.  
+- [Portfolio Website](https://sarahmalaras.vercel.app/) – Personal portfolio showcasing my projects and web development skills.  
+
+## Currently Learning
+Learning **TypeScript, Next.js**, and **state management for scalable web apps**.
+
+## Connect with Me
+- LinkedIn: [linkedin.com/in/sarah-isabelle-malaras](https://www.linkedin.com/in/sarah-isabelle-malaras-b11a9032a/)  
+- Email: malaras.sarah@gmail.com
